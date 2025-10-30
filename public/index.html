@@ -1,0 +1,53 @@
+<!doctype html><html lang="de"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SpaceStays – Ferienwohnungen & Verfügbarkeiten</title>
+<link href="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.13/index.global.min.css" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head><body>
+<header class="header"><div class="container nav">
+  <div class="brand"><img src="assets/logo.svg" alt="Logo"><span>SpaceStays</span></div>
+  <nav class="nav-links">
+    <a href="#wohnungen">Wohnungen</a>
+    <a href="#kalender">Kalender</a>
+    <a class="btn btn-primary" href="https://spacestays.smoobu.net/de/booking" target="_blank" rel="noopener">Jetzt buchen</a>
+  </nav>
+</div></header>
+<main>
+<section id="hero" class="hero container">
+  <div class="hero-text">
+    <h1>Ferienwohnungen in Essen & NRW</h1>
+    <p>Modern, zentral, Self Check‑in – gereinigt von SpaceClean.</p>
+    <div class="hero-actions">
+      <a class="btn" href="#wohnungen">Unterkünfte ansehen</a>
+      <a class="btn btn-primary" href="#kalender">Verfügbarkeit prüfen</a>
+    </div>
+    <div class="badges"><span class="badge">🗝️ Self Check‑in</span><span class="badge">✨ Professionell gereinigt</span><span class="badge">📍 Zentrale Lage</span></div>
+  </div>
+  <div class="hero-media card"><div class="slideshow">
+    <img class="slide active" src="assets/hero1.jpg" alt="Slide 1">
+    <img class="slide" src="assets/hero2.jpg" alt="Slide 2">
+    <img class="slide" src="assets/hero3.jpg" alt="Slide 3">
+  </div></div>
+</section>
+<section id="wohnungen" class="section"><div class="container">
+  <h2>Unsere Wohnungen</h2>
+  <div class="grid">
+    <article class="card listing"><img src="assets/apt1.jpg" alt=""><div class="pad"><h3>Apartment Essen‑Zentrum</h3><p>2 Zimmer • 4 Gäste • Balkon</p><div class="actions"><a class="btn" href="#kalender">Kalender</a><a class="btn btn-primary" href="https://spacestays.smoobu.net/de/booking" target="_blank">Buchen</a></div></div></article>
+    <article class="card listing"><img src="assets/apt2.jpg" alt=""><div class="pad"><h3>Loft Bochum</h3><p>1,5 Zimmer • 3 Gäste • Citynah</p><div class="actions"><a class="btn" href="#kalender">Kalender</a><a class="btn btn-primary" href="https://spacestays.smoobu.net/de/booking" target="_blank">Buchen</a></div></div></article>
+    <article class="card listing"><img src="assets/apt3.jpg" alt=""><div class="pad"><h3>Studio Duisburg</h3><p>Studio • 2 Gäste • Smart TV</p><div class="actions"><a class="btn" href="#kalender">Kalender</a><a class="btn btn-primary" href="https://spacestays.smoobu.net/de/booking" target="_blank">Buchen</a></div></div></article>
+  </div>
+</div></section>
+<section id="kalender" class="section"><div class="container">
+  <h2>Verfügbarkeiten (alle Objekte)</h2>
+  <p class="lead">Belegte Tage werden farbig pro Unterkunft angezeigt.</p>
+  <div id="legend" class="legend"></div>
+  <div id="calendar" class="card"></div>
+  <div class="embed card"><h3>Sofort buchen</h3>
+    <iframe src="https://spacestays.smoobu.net/de/booking" width="100%" height="900" frameborder="0" scrolling="no" style="border-radius:12px;overflow:hidden"></iframe>
+  </div>
+</div></section>
+</main>
+<footer class="footer"><p>© 2025 SpaceStays • <a href="impressum.html">Impressum</a> • <a href="datenschutz.html">Datenschutz</a></p></footer>
+<script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.13/index.global.min.js"></script>
+<script src="script.js" defer></script>
+</body></html>
